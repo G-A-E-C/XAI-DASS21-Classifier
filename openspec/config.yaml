@@ -1,0 +1,14 @@
+schema: spec-driven
+
+context: |
+  Tech stack: Python 3.10+, Scikit-Learn, SHAP Library, Pandas, NumPy[cite: 6]
+  Architecture Style: C4 Containers model, Sequential Pipeline (Load -> Preprocess -> Train -> Explain -> Export)
+  Domain: Clinical Psychology analytics, Kaggle DASS-21 Dataset (+47,000 records)[cite: 4, 6]
+  Coding standards: PEP 8 compliant, strict typing, complete docstrings[cite: 6]
+
+rules:
+  proposal:
+    - "El código propuesto SHALL acatarse estrictamente a los nombres de las clases definidas en `specs/architecture.md`."
+    - "Toda función crítica debe incluir su respectiva prueba unitaria básica[cite: 6]."
+  tasks:
+    - "Dividir la implementación en scripts modulares dentro de la carpeta `src/`."

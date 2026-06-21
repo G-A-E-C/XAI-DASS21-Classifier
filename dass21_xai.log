@@ -1,0 +1,682 @@
+2026-06-21 11:14:47 | INFO     | DASS21_XAI | Iniciando carga desde: /tmp/tmpky3ffe1s.csv
+2026-06-21 11:14:47 | INFO     | DASS21_XAI | Esquema validado correctamente (21 columnas)
+2026-06-21 11:14:47 | INFO     | DASS21_XAI | TIMING | DASS21Loader.load | 0.0062 s
+2026-06-21 11:14:47 | INFO     | DASS21_XAI | Dataset cargado: 500 filas, 24 columnas
+2026-06-21 11:14:47 | INFO     | DASS21_XAI | Iniciando limpieza de datos
+2026-06-21 11:14:47 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.clean | 0.0099 s
+2026-06-21 11:14:47 | INFO     | DASS21_XAI | Limpieza completada: 500 filas restantes
+2026-06-21 11:14:47 | INFO     | DASS21_XAI | Iniciando codificación de datos
+2026-06-21 11:14:47 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.encode | 0.0020 s
+2026-06-21 11:14:47 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.split | 0.0143 s
+2026-06-21 11:14:47 | INFO     | DASS21_XAI | Split completado: 400 train / 100 test
+2026-06-21 11:14:59 | INFO     | DASS21_XAI | Iniciando carga desde: /tmp/nonexistent.csv
+2026-06-21 11:14:59 | ERROR    | DASS21_XAI | Archivo no encontrado: /tmp/nonexistent.csv
+2026-06-21 11:14:59 | INFO     | DASS21_XAI | Iniciando carga desde: /tmp/tmpayo6bgqh.csv
+2026-06-21 11:14:59 | ERROR    | DASS21_XAI | Columnas requeridas ausentes: ['Q1', 'Q2', 'Q3', 'Q4', 'Q5', 'Q6', 'Q7', 'Q8', 'Q9', 'Q10', 'Q11', 'Q12', 'Q13', 'Q14', 'Q15', 'Q16', 'Q17', 'Q18', 'Q19', 'Q20', 'Q21']
+2026-06-21 11:14:59 | ERROR    | DASS21_XAI | Esquema del dataset inválido: /tmp/tmpayo6bgqh.csv
+2026-06-21 11:14:59 | INFO     | DASS21_XAI | Iniciando carga desde: /tmp/tmpbdltb699.csv
+2026-06-21 11:14:59 | WARNING  | DASS21_XAI | Columna Q1 contiene valores nulos
+2026-06-21 11:14:59 | INFO     | DASS21_XAI | Esquema validado correctamente (21 columnas)
+2026-06-21 11:14:59 | INFO     | DASS21_XAI | TIMING | DASS21Loader.load | 0.0040 s
+2026-06-21 11:14:59 | INFO     | DASS21_XAI | Dataset cargado: 100 filas, 24 columnas
+2026-06-21 11:14:59 | INFO     | DASS21_XAI | Iniciando limpieza de datos
+2026-06-21 11:14:59 | INFO     | DASS21_XAI | Filas eliminadas por valores nulos: 10
+2026-06-21 11:14:59 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.clean | 0.0090 s
+2026-06-21 11:14:59 | INFO     | DASS21_XAI | Limpieza completada: 90 filas restantes
+2026-06-21 11:14:59 | INFO     | DASS21_XAI | Iniciando carga desde: /tmp/tmpms42ejv0.csv
+2026-06-21 11:14:59 | WARNING  | DASS21_XAI | Columna Q1 tiene 43 valores fuera de rango [0, 3]
+2026-06-21 11:14:59 | WARNING  | DASS21_XAI | Columna Q2 tiene 46 valores fuera de rango [0, 3]
+2026-06-21 11:14:59 | WARNING  | DASS21_XAI | Columna Q3 tiene 36 valores fuera de rango [0, 3]
+2026-06-21 11:14:59 | WARNING  | DASS21_XAI | Columna Q4 tiene 34 valores fuera de rango [0, 3]
+2026-06-21 11:14:59 | WARNING  | DASS21_XAI | Columna Q5 tiene 43 valores fuera de rango [0, 3]
+2026-06-21 11:14:59 | WARNING  | DASS21_XAI | Columna Q6 tiene 52 valores fuera de rango [0, 3]
+2026-06-21 11:14:59 | WARNING  | DASS21_XAI | Columna Q7 tiene 32 valores fuera de rango [0, 3]
+2026-06-21 11:14:59 | WARNING  | DASS21_XAI | Columna Q8 tiene 45 valores fuera de rango [0, 3]
+2026-06-21 11:14:59 | WARNING  | DASS21_XAI | Columna Q9 tiene 43 valores fuera de rango [0, 3]
+2026-06-21 11:14:59 | WARNING  | DASS21_XAI | Columna Q10 tiene 47 valores fuera de rango [0, 3]
+2026-06-21 11:14:59 | WARNING  | DASS21_XAI | Columna Q11 tiene 42 valores fuera de rango [0, 3]
+2026-06-21 11:14:59 | WARNING  | DASS21_XAI | Columna Q12 tiene 48 valores fuera de rango [0, 3]
+2026-06-21 11:14:59 | WARNING  | DASS21_XAI | Columna Q13 tiene 43 valores fuera de rango [0, 3]
+2026-06-21 11:14:59 | WARNING  | DASS21_XAI | Columna Q14 tiene 46 valores fuera de rango [0, 3]
+2026-06-21 11:14:59 | WARNING  | DASS21_XAI | Columna Q15 tiene 43 valores fuera de rango [0, 3]
+2026-06-21 11:14:59 | WARNING  | DASS21_XAI | Columna Q16 tiene 47 valores fuera de rango [0, 3]
+2026-06-21 11:14:59 | WARNING  | DASS21_XAI | Columna Q17 tiene 41 valores fuera de rango [0, 3]
+2026-06-21 11:14:59 | WARNING  | DASS21_XAI | Columna Q18 tiene 40 valores fuera de rango [0, 3]
+2026-06-21 11:14:59 | WARNING  | DASS21_XAI | Columna Q19 tiene 46 valores fuera de rango [0, 3]
+2026-06-21 11:14:59 | WARNING  | DASS21_XAI | Columna Q20 tiene 39 valores fuera de rango [0, 3]
+2026-06-21 11:14:59 | WARNING  | DASS21_XAI | Columna Q21 tiene 42 valores fuera de rango [0, 3]
+2026-06-21 11:14:59 | INFO     | DASS21_XAI | Esquema validado correctamente (21 columnas)
+2026-06-21 11:14:59 | INFO     | DASS21_XAI | TIMING | DASS21Loader.load | 0.0046 s
+2026-06-21 11:14:59 | INFO     | DASS21_XAI | Dataset cargado: 100 filas, 24 columnas
+2026-06-21 11:14:59 | INFO     | DASS21_XAI | Iniciando limpieza de datos
+2026-06-21 11:14:59 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.clean | 0.0080 s
+2026-06-21 11:14:59 | INFO     | DASS21_XAI | Limpieza completada: 100 filas restantes
+2026-06-21 11:14:59 | INFO     | DASS21_XAI | Iniciando carga desde: /tmp/tmpnxytjvpf.csv
+2026-06-21 11:14:59 | INFO     | DASS21_XAI | Esquema validado correctamente (21 columnas)
+2026-06-21 11:14:59 | INFO     | DASS21_XAI | TIMING | DASS21Loader.load | 0.0374 s
+2026-06-21 11:14:59 | INFO     | DASS21_XAI | Dataset cargado: 50000 filas, 22 columnas
+2026-06-21 11:14:59 | INFO     | DASS21_XAI | Iniciando limpieza de datos
+2026-06-21 11:14:59 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.clean | 0.0194 s
+2026-06-21 11:14:59 | INFO     | DASS21_XAI | Limpieza completada: 50000 filas restantes
+2026-06-21 11:14:59 | INFO     | DASS21_XAI | Iniciando codificación de datos
+2026-06-21 11:14:59 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.encode | 0.0049 s
+2026-06-21 11:14:59 | ERROR    | DASS21_XAI | Columnas objetivo ausentes: ['Anxiety', 'Stress']
+2026-06-21 11:15:05 | INFO     | DASS21_XAI | Iniciando carga desde: /tmp/tmp4vglp7nb.csv
+2026-06-21 11:15:05 | INFO     | DASS21_XAI | Esquema validado correctamente (21 columnas)
+2026-06-21 11:15:05 | INFO     | DASS21_XAI | TIMING | DASS21Loader.load | 0.0442 s
+2026-06-21 11:15:05 | INFO     | DASS21_XAI | Dataset cargado: 50000 filas, 24 columnas
+2026-06-21 11:15:05 | INFO     | DASS21_XAI | Iniciando limpieza de datos
+2026-06-21 11:15:05 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.clean | 0.0248 s
+2026-06-21 11:15:05 | INFO     | DASS21_XAI | Limpieza completada: 50000 filas restantes
+2026-06-21 11:15:05 | INFO     | DASS21_XAI | Iniciando codificación de datos
+2026-06-21 11:15:05 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.encode | 0.0093 s
+2026-06-21 11:15:05 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.split | 0.0336 s
+2026-06-21 11:15:05 | INFO     | DASS21_XAI | Split completado: 40000 train / 10000 test
+2026-06-21 11:44:50 | INFO     | DASS21_XAI | Iniciando carga desde: /tmp/tmpcvawri4v.csv
+2026-06-21 11:44:50 | INFO     | DASS21_XAI | Esquema validado correctamente (21 columnas)
+2026-06-21 11:44:50 | INFO     | DASS21_XAI | TIMING | DASS21Loader.load | 0.0486 s
+2026-06-21 11:44:50 | INFO     | DASS21_XAI | Dataset cargado: 5000 filas, 24 columnas
+2026-06-21 11:44:50 | INFO     | DASS21_XAI | Iniciando limpieza de datos
+2026-06-21 11:44:50 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.clean | 0.0370 s
+2026-06-21 11:44:50 | INFO     | DASS21_XAI | Limpieza completada: 5000 filas restantes
+2026-06-21 11:44:50 | INFO     | DASS21_XAI | Iniciando codificación de datos
+2026-06-21 11:44:50 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.encode | 0.0025 s
+2026-06-21 11:44:50 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.split | 0.0631 s
+2026-06-21 11:44:50 | INFO     | DASS21_XAI | Split completado: 4000 train / 1000 test
+2026-06-21 11:44:50 | INFO     | DASS21_XAI | Iniciando entrenamiento: 4000 muestras, 21 características
+2026-06-21 11:44:50 | INFO     | DASS21_XAI | TIMING | RandomForestTrainer.train | 0.1686 s
+2026-06-21 11:44:50 | INFO     | DASS21_XAI | Iniciando validación cruzada: k=5, 4000 muestras
+2026-06-21 11:44:51 | INFO     | DASS21_XAI | Fold 1/5 | precisión=0.1891 | recall=0.1899 | f1=0.1892
+2026-06-21 11:44:51 | INFO     | DASS21_XAI | Fold 2/5 | precisión=0.2030 | recall=0.2033 | f1=0.2028
+2026-06-21 11:44:51 | INFO     | DASS21_XAI | Fold 3/5 | precisión=0.2151 | recall=0.2143 | f1=0.2145
+2026-06-21 11:44:51 | INFO     | DASS21_XAI | Fold 4/5 | precisión=0.1812 | recall=0.1814 | f1=0.1811
+2026-06-21 11:44:51 | INFO     | DASS21_XAI | Fold 5/5 | precisión=0.1817 | recall=0.1808 | f1=0.1811
+2026-06-21 11:44:51 | INFO     | DASS21_XAI | TIMING | RandomForestTrainer.cross_validate | 0.8476 s
+2026-06-21 11:44:51 | INFO     | DASS21_XAI | CV promedio | precisión=0.1940±0.0131 | recall=0.1940±0.0130 | f1=0.1937±0.0131
+2026-06-21 11:44:51 | INFO     | DASS21_XAI | TIMING | RandomForestTrainer.predict | 0.0420 s
+2026-06-21 11:44:51 | INFO     | DASS21_XAI | TIMING | RandomForestTrainer.evaluate | 0.0226 s
+2026-06-21 11:44:51 | INFO     | DASS21_XAI | Evaluación | precisión=0.1846 | recall=0.1849 | f1=0.1846
+2026-06-21 11:44:51 | WARNING  | DASS21_XAI | F1-Score (0.1846) por debajo del umbral (0.80). Modo de explicación deshabilitado.
+2026-06-21 11:45:09 | INFO     | DASS21_XAI | Iniciando carga desde: /tmp/tmphlulzq70.csv
+2026-06-21 11:45:09 | INFO     | DASS21_XAI | Esquema validado correctamente (21 columnas)
+2026-06-21 11:45:09 | INFO     | DASS21_XAI | TIMING | DASS21Loader.load | 0.0147 s
+2026-06-21 11:45:09 | INFO     | DASS21_XAI | Dataset cargado: 5000 filas, 24 columnas
+2026-06-21 11:45:09 | INFO     | DASS21_XAI | Iniciando limpieza de datos
+2026-06-21 11:45:09 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.clean | 0.0256 s
+2026-06-21 11:45:09 | INFO     | DASS21_XAI | Limpieza completada: 5000 filas restantes
+2026-06-21 11:45:09 | INFO     | DASS21_XAI | Iniciando codificación de datos
+2026-06-21 11:45:09 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.encode | 0.0029 s
+2026-06-21 11:45:09 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.split | 0.0189 s
+2026-06-21 11:45:09 | INFO     | DASS21_XAI | Split completado: 4000 train / 1000 test
+2026-06-21 11:45:09 | INFO     | DASS21_XAI | Iniciando entrenamiento: 4000 muestras, 21 características
+2026-06-21 11:45:09 | INFO     | DASS21_XAI | TIMING | RandomForestTrainer.train | 0.2208 s
+2026-06-21 11:45:09 | INFO     | DASS21_XAI | Iniciando validación cruzada: k=5, 4000 muestras
+2026-06-21 11:45:09 | INFO     | DASS21_XAI | Fold 1/5 | precisión=0.1922 | recall=0.2000 | f1=0.1960
+2026-06-21 11:45:10 | INFO     | DASS21_XAI | Fold 2/5 | precisión=0.3925 | recall=0.3997 | f1=0.3960
+2026-06-21 11:45:10 | INFO     | DASS21_XAI | Fold 3/5 | precisión=0.4925 | recall=0.2305 | f1=0.2516
+2026-06-21 11:45:10 | INFO     | DASS21_XAI | Fold 4/5 | precisión=0.2930 | recall=0.2211 | f1=0.2312
+2026-06-21 11:45:10 | INFO     | DASS21_XAI | Fold 5/5 | precisión=0.1917 | recall=0.1997 | f1=0.1957
+2026-06-21 11:45:10 | INFO     | DASS21_XAI | TIMING | RandomForestTrainer.cross_validate | 0.6123 s
+2026-06-21 11:45:10 | INFO     | DASS21_XAI | CV promedio | precisión=0.3124±0.1168 | recall=0.2502±0.0757 | f1=0.2541±0.0741
+2026-06-21 11:45:10 | INFO     | DASS21_XAI | TIMING | RandomForestTrainer.evaluate | 0.0335 s
+2026-06-21 11:45:10 | INFO     | DASS21_XAI | Evaluación | precisión=0.3428 | recall=0.2250 | f1=0.2392
+2026-06-21 11:45:10 | WARNING  | DASS21_XAI | F1-Score (0.2392) por debajo del umbral (0.80). Modo de explicación deshabilitado.
+2026-06-21 11:45:10 | INFO     | DASS21_XAI | Iniciando entrenamiento: 4000 muestras, 21 características
+2026-06-21 11:45:10 | INFO     | DASS21_XAI | TIMING | RandomForestTrainer.train | 0.1194 s
+2026-06-21 11:45:10 | INFO     | DASS21_XAI | Iniciando validación cruzada: k=5, 4000 muestras
+2026-06-21 11:45:10 | INFO     | DASS21_XAI | Fold 1/5 | precisión=0.1922 | recall=0.2000 | f1=0.1960
+2026-06-21 11:45:10 | INFO     | DASS21_XAI | Fold 2/5 | precisión=0.3925 | recall=0.3997 | f1=0.3960
+2026-06-21 11:45:10 | INFO     | DASS21_XAI | Fold 3/5 | precisión=0.4925 | recall=0.2305 | f1=0.2516
+2026-06-21 11:45:11 | INFO     | DASS21_XAI | Fold 4/5 | precisión=0.2930 | recall=0.2211 | f1=0.2312
+2026-06-21 11:45:11 | INFO     | DASS21_XAI | Fold 5/5 | precisión=0.1917 | recall=0.1997 | f1=0.1957
+2026-06-21 11:45:11 | INFO     | DASS21_XAI | TIMING | RandomForestTrainer.cross_validate | 0.5941 s
+2026-06-21 11:45:11 | INFO     | DASS21_XAI | CV promedio | precisión=0.3124±0.1168 | recall=0.2502±0.0757 | f1=0.2541±0.0741
+2026-06-21 11:45:11 | INFO     | DASS21_XAI | TIMING | RandomForestTrainer.evaluate | 0.0205 s
+2026-06-21 11:45:11 | INFO     | DASS21_XAI | Evaluación | precisión=0.3265 | recall=0.2250 | f1=0.2384
+2026-06-21 11:45:11 | WARNING  | DASS21_XAI | F1-Score (0.2384) por debajo del umbral (0.80). Modo de explicación deshabilitado.
+2026-06-21 11:45:11 | INFO     | DASS21_XAI | TIMING | RandomForestTrainer.save | 0.0301 s
+2026-06-21 11:45:11 | INFO     | DASS21_XAI | Modelo persistido en: /tmp/test_rf.joblib
+2026-06-21 11:45:11 | INFO     | DASS21_XAI | TIMING | RandomForestTrainer.load | 0.0224 s
+2026-06-21 11:45:11 | INFO     | DASS21_XAI | Modelo cargado desde: /tmp/test_rf.joblib
+2026-06-21 11:45:11 | INFO     | DASS21_XAI | TIMING | RandomForestTrainer.predict | 0.0147 s
+2026-06-21 11:45:11 | INFO     | DASS21_XAI | TIMING | RandomForestTrainer.predict | 0.0269 s
+2026-06-21 11:45:22 | INFO     | DASS21_XAI | Iniciando carga desde: /tmp/tmpjq68ozgg.csv
+2026-06-21 11:45:22 | INFO     | DASS21_XAI | Esquema validado correctamente (21 columnas)
+2026-06-21 11:45:22 | INFO     | DASS21_XAI | TIMING | DASS21Loader.load | 0.0107 s
+2026-06-21 11:45:22 | INFO     | DASS21_XAI | Dataset cargado: 5000 filas, 24 columnas
+2026-06-21 11:45:22 | INFO     | DASS21_XAI | Iniciando limpieza de datos
+2026-06-21 11:45:22 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.clean | 0.0124 s
+2026-06-21 11:45:22 | INFO     | DASS21_XAI | Limpieza completada: 5000 filas restantes
+2026-06-21 11:45:22 | INFO     | DASS21_XAI | Iniciando codificación de datos
+2026-06-21 11:45:22 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.encode | 0.0029 s
+2026-06-21 11:45:22 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.split | 0.0137 s
+2026-06-21 11:45:22 | INFO     | DASS21_XAI | Split completado: 4000 train / 1000 test
+2026-06-21 11:45:22 | INFO     | DASS21_XAI | Iniciando entrenamiento: 4000 muestras, 21 características
+2026-06-21 11:45:22 | INFO     | DASS21_XAI | TIMING | RandomForestTrainer.train | 0.1142 s
+2026-06-21 11:45:23 | INFO     | DASS21_XAI | TIMING | RandomForestTrainer.evaluate | 0.0236 s
+2026-06-21 11:45:23 | INFO     | DASS21_XAI | Evaluación | precisión=1.0000 | recall=1.0000 | f1=1.0000
+2026-06-21 11:45:23 | INFO     | DASS21_XAI | F1-Score (1.0000) supera el umbral (0.80). Modo de explicación habilitado.
+2026-06-21 12:12:54 | INFO     | DASS21_XAI | Pipeline: IDLE → CARGANDO
+2026-06-21 12:12:54 | INFO     | DASS21_XAI | Iniciando carga desde: /tmp/test_pipeline_load.csv
+2026-06-21 12:12:54 | INFO     | DASS21_XAI | Esquema validado correctamente (21 columnas)
+2026-06-21 12:12:54 | INFO     | DASS21_XAI | TIMING | DASS21Loader.load | 0.0165 s
+2026-06-21 12:12:54 | INFO     | DASS21_XAI | Dataset cargado: 500 filas, 24 columnas
+2026-06-21 12:12:54 | INFO     | DASS21_XAI | Pipeline: CARGANDO → PREPROCESANDO
+2026-06-21 12:12:54 | INFO     | DASS21_XAI | Iniciando limpieza de datos
+2026-06-21 12:12:54 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.clean | 0.0205 s
+2026-06-21 12:12:54 | INFO     | DASS21_XAI | Limpieza completada: 500 filas restantes
+2026-06-21 12:12:54 | INFO     | DASS21_XAI | Iniciando codificación de datos
+2026-06-21 12:12:54 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.encode | 0.0028 s
+2026-06-21 12:12:54 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.split | 0.0238 s
+2026-06-21 12:12:54 | INFO     | DASS21_XAI | Split completado: 400 train / 100 test
+2026-06-21 12:12:54 | INFO     | DASS21_XAI | Pipeline: datos listos (400 train, 100 test)
+2026-06-21 12:12:54 | INFO     | DASS21_XAI | Pipeline: IDLE → ENTRENANDO
+2026-06-21 12:12:54 | INFO     | DASS21_XAI | Iniciando entrenamiento: 400 muestras, 21 características
+2026-06-21 12:12:54 | ERROR    | DASS21_XAI | No hay datos: ejecute run_load() primero
+2026-06-21 12:12:54 | ERROR    | DASS21_XAI | Pipeline en estado ENTRENANDO: predicción bloqueada
+2026-06-21 12:12:54 | ERROR    | DASS21_XAI | Pipeline en estado LISTO: explicaciones no disponibles
+2026-06-21 12:12:54 | INFO     | DASS21_XAI | Pipeline: IDLE → CARGANDO
+2026-06-21 12:12:54 | INFO     | DASS21_XAI | Iniciando carga desde: /tmp/test_transitions.csv
+2026-06-21 12:12:54 | INFO     | DASS21_XAI | Esquema validado correctamente (21 columnas)
+2026-06-21 12:12:54 | INFO     | DASS21_XAI | TIMING | DASS21Loader.load | 0.0058 s
+2026-06-21 12:12:54 | INFO     | DASS21_XAI | Dataset cargado: 500 filas, 24 columnas
+2026-06-21 12:12:54 | INFO     | DASS21_XAI | Pipeline: CARGANDO → PREPROCESANDO
+2026-06-21 12:12:54 | INFO     | DASS21_XAI | Iniciando limpieza de datos
+2026-06-21 12:12:54 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.clean | 0.0153 s
+2026-06-21 12:12:54 | INFO     | DASS21_XAI | Limpieza completada: 500 filas restantes
+2026-06-21 12:12:54 | INFO     | DASS21_XAI | Iniciando codificación de datos
+2026-06-21 12:12:54 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.encode | 0.0038 s
+2026-06-21 12:12:54 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.split | 0.0027 s
+2026-06-21 12:12:54 | INFO     | DASS21_XAI | Split completado: 400 train / 100 test
+2026-06-21 12:12:54 | INFO     | DASS21_XAI | Pipeline: datos listos (400 train, 100 test)
+2026-06-21 12:12:54 | INFO     | DASS21_XAI | Pipeline: IDLE → ENTRENANDO
+2026-06-21 12:12:54 | INFO     | DASS21_XAI | Iniciando entrenamiento: 400 muestras, 21 características
+2026-06-21 12:12:55 | INFO     | DASS21_XAI | Inicializando SHAP TreeExplainer
+2026-06-21 12:12:55 | INFO     | DASS21_XAI | TIMING | SHAPExplainer.fit | 0.0063 s
+2026-06-21 12:12:55 | INFO     | DASS21_XAI | Inicializando SHAP TreeExplainer
+2026-06-21 12:12:55 | INFO     | DASS21_XAI | TIMING | SHAPExplainer.fit | 0.0042 s
+2026-06-21 12:12:55 | INFO     | DASS21_XAI | TIMING | SHAPExplainer.explain_local | 0.1608 s
+2026-06-21 12:12:55 | INFO     | DASS21_XAI | Inicializando SHAP TreeExplainer
+2026-06-21 12:12:55 | INFO     | DASS21_XAI | TIMING | SHAPExplainer.fit | 0.0035 s
+2026-06-21 12:12:55 | INFO     | DASS21_XAI | TIMING | SHAPExplainer.explain_local | 0.1611 s
+2026-06-21 12:12:55 | ERROR    | DASS21_XAI | Explainer no inicializado: ejecute fit() primero
+2026-06-21 12:12:55 | INFO     | DASS21_XAI | Inicializando SHAP TreeExplainer
+2026-06-21 12:12:55 | INFO     | DASS21_XAI | TIMING | SHAPExplainer.fit | 0.0034 s
+2026-06-21 12:12:55 | INFO     | DASS21_XAI | TIMING | SHAPExplainer.explain_local | 0.0025 s
+2026-06-21 12:13:18 | INFO     | DASS21_XAI | Pipeline: IDLE → CARGANDO
+2026-06-21 12:13:18 | INFO     | DASS21_XAI | Iniciando carga desde: /tmp/test_pipeline_load.csv
+2026-06-21 12:13:18 | INFO     | DASS21_XAI | Esquema validado correctamente (21 columnas)
+2026-06-21 12:13:18 | INFO     | DASS21_XAI | TIMING | DASS21Loader.load | 0.0126 s
+2026-06-21 12:13:18 | INFO     | DASS21_XAI | Dataset cargado: 500 filas, 24 columnas
+2026-06-21 12:13:18 | INFO     | DASS21_XAI | Pipeline: CARGANDO → PREPROCESANDO
+2026-06-21 12:13:18 | INFO     | DASS21_XAI | Iniciando limpieza de datos
+2026-06-21 12:13:18 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.clean | 0.0190 s
+2026-06-21 12:13:18 | INFO     | DASS21_XAI | Limpieza completada: 500 filas restantes
+2026-06-21 12:13:18 | INFO     | DASS21_XAI | Iniciando codificación de datos
+2026-06-21 12:13:18 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.encode | 0.0041 s
+2026-06-21 12:13:18 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.split | 0.0201 s
+2026-06-21 12:13:18 | INFO     | DASS21_XAI | Split completado: 400 train / 100 test
+2026-06-21 12:13:18 | INFO     | DASS21_XAI | Pipeline: datos listos (400 train, 100 test)
+2026-06-21 12:13:18 | INFO     | DASS21_XAI | Pipeline: IDLE → CARGANDO
+2026-06-21 12:13:18 | INFO     | DASS21_XAI | Iniciando carga desde: /tmp/test_pipeline_train.csv
+2026-06-21 12:13:18 | INFO     | DASS21_XAI | Esquema validado correctamente (21 columnas)
+2026-06-21 12:13:18 | INFO     | DASS21_XAI | TIMING | DASS21Loader.load | 0.0055 s
+2026-06-21 12:13:18 | INFO     | DASS21_XAI | Dataset cargado: 500 filas, 24 columnas
+2026-06-21 12:13:18 | INFO     | DASS21_XAI | Pipeline: CARGANDO → PREPROCESANDO
+2026-06-21 12:13:18 | INFO     | DASS21_XAI | Iniciando limpieza de datos
+2026-06-21 12:13:18 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.clean | 0.0149 s
+2026-06-21 12:13:18 | INFO     | DASS21_XAI | Limpieza completada: 500 filas restantes
+2026-06-21 12:13:18 | INFO     | DASS21_XAI | Iniciando codificación de datos
+2026-06-21 12:13:18 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.encode | 0.0039 s
+2026-06-21 12:13:18 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.split | 0.0026 s
+2026-06-21 12:13:18 | INFO     | DASS21_XAI | Split completado: 400 train / 100 test
+2026-06-21 12:13:18 | INFO     | DASS21_XAI | Pipeline: datos listos (400 train, 100 test)
+2026-06-21 12:13:18 | INFO     | DASS21_XAI | Pipeline: LISTO → ENTRENANDO
+2026-06-21 12:13:18 | INFO     | DASS21_XAI | Iniciando entrenamiento: 400 muestras, 21 características
+2026-06-21 12:13:19 | INFO     | DASS21_XAI | TIMING | RandomForestTrainer.train | 0.1287 s
+2026-06-21 12:13:19 | INFO     | DASS21_XAI | Iniciando validación cruzada: k=5, 400 muestras
+2026-06-21 12:13:19 | INFO     | DASS21_XAI | Fold 1/5 | precisión=0.8190 | recall=0.8030 | f1=0.7980
+2026-06-21 12:13:19 | INFO     | DASS21_XAI | Fold 2/5 | precisión=0.8499 | recall=0.8499 | f1=0.8499
+2026-06-21 12:13:19 | INFO     | DASS21_XAI | Fold 3/5 | precisión=0.8377 | recall=0.8375 | f1=0.8375
+2026-06-21 12:13:19 | INFO     | DASS21_XAI | Fold 4/5 | precisión=0.8377 | recall=0.8375 | f1=0.8375
+2026-06-21 12:13:19 | INFO     | DASS21_XAI | Fold 5/5 | precisión=0.8429 | recall=0.8375 | f1=0.8369
+2026-06-21 12:13:19 | INFO     | DASS21_XAI | TIMING | RandomForestTrainer.cross_validate | 0.6617 s
+2026-06-21 12:13:19 | INFO     | DASS21_XAI | CV promedio | precisión=0.8374±0.0103 | recall=0.8331±0.0158 | f1=0.8319±0.0177
+2026-06-21 12:13:19 | INFO     | DASS21_XAI | TIMING | RandomForestTrainer.evaluate | 0.0219 s
+2026-06-21 12:13:19 | INFO     | DASS21_XAI | Evaluación | precisión=0.8399 | recall=0.8399 | f1=0.8399
+2026-06-21 12:13:19 | INFO     | DASS21_XAI | F1-Score (0.8399) supera el umbral (0.80). Modo de explicación habilitado.
+2026-06-21 12:13:19 | INFO     | DASS21_XAI | Inicializando SHAP TreeExplainer
+2026-06-21 12:13:19 | INFO     | DASS21_XAI | TIMING | SHAPExplainer.fit | 0.0038 s
+2026-06-21 12:13:19 | INFO     | DASS21_XAI | Pipeline: modelo entrenado y explainer listo (F1=0.8399)
+2026-06-21 12:13:19 | ERROR    | DASS21_XAI | No hay datos: ejecute run_load() primero
+2026-06-21 12:13:19 | ERROR    | DASS21_XAI | Pipeline en estado ENTRENANDO: predicción bloqueada
+2026-06-21 12:13:19 | ERROR    | DASS21_XAI | Pipeline en estado LISTO: explicaciones no disponibles
+2026-06-21 12:13:19 | INFO     | DASS21_XAI | Pipeline: IDLE → CARGANDO
+2026-06-21 12:13:19 | INFO     | DASS21_XAI | Iniciando carga desde: /tmp/test_transitions.csv
+2026-06-21 12:13:19 | INFO     | DASS21_XAI | Esquema validado correctamente (21 columnas)
+2026-06-21 12:13:19 | INFO     | DASS21_XAI | TIMING | DASS21Loader.load | 0.0059 s
+2026-06-21 12:13:19 | INFO     | DASS21_XAI | Dataset cargado: 500 filas, 24 columnas
+2026-06-21 12:13:19 | INFO     | DASS21_XAI | Pipeline: CARGANDO → PREPROCESANDO
+2026-06-21 12:13:19 | INFO     | DASS21_XAI | Iniciando limpieza de datos
+2026-06-21 12:13:19 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.clean | 0.0151 s
+2026-06-21 12:13:19 | INFO     | DASS21_XAI | Limpieza completada: 500 filas restantes
+2026-06-21 12:13:19 | INFO     | DASS21_XAI | Iniciando codificación de datos
+2026-06-21 12:13:19 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.encode | 0.0028 s
+2026-06-21 12:13:19 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.split | 0.0025 s
+2026-06-21 12:13:19 | INFO     | DASS21_XAI | Split completado: 400 train / 100 test
+2026-06-21 12:13:19 | INFO     | DASS21_XAI | Pipeline: datos listos (400 train, 100 test)
+2026-06-21 12:13:19 | INFO     | DASS21_XAI | Pipeline: IDLE → CARGANDO
+2026-06-21 12:13:19 | INFO     | DASS21_XAI | Iniciando carga desde: /tmp/test_pipeline_export.csv
+2026-06-21 12:13:19 | INFO     | DASS21_XAI | Esquema validado correctamente (21 columnas)
+2026-06-21 12:13:19 | INFO     | DASS21_XAI | TIMING | DASS21Loader.load | 0.0134 s
+2026-06-21 12:13:19 | INFO     | DASS21_XAI | Dataset cargado: 500 filas, 24 columnas
+2026-06-21 12:13:19 | INFO     | DASS21_XAI | Pipeline: CARGANDO → PREPROCESANDO
+2026-06-21 12:13:19 | INFO     | DASS21_XAI | Iniciando limpieza de datos
+2026-06-21 12:13:19 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.clean | 0.0144 s
+2026-06-21 12:13:19 | INFO     | DASS21_XAI | Limpieza completada: 500 filas restantes
+2026-06-21 12:13:19 | INFO     | DASS21_XAI | Iniciando codificación de datos
+2026-06-21 12:13:19 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.encode | 0.0030 s
+2026-06-21 12:13:19 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.split | 0.0025 s
+2026-06-21 12:13:19 | INFO     | DASS21_XAI | Split completado: 400 train / 100 test
+2026-06-21 12:13:19 | INFO     | DASS21_XAI | Pipeline: datos listos (400 train, 100 test)
+2026-06-21 12:13:19 | INFO     | DASS21_XAI | Pipeline: LISTO → ENTRENANDO
+2026-06-21 12:13:19 | INFO     | DASS21_XAI | Iniciando entrenamiento: 400 muestras, 21 características
+2026-06-21 12:13:20 | INFO     | DASS21_XAI | TIMING | RandomForestTrainer.train | 0.1034 s
+2026-06-21 12:13:20 | INFO     | DASS21_XAI | Iniciando validación cruzada: k=5, 400 muestras
+2026-06-21 12:13:20 | INFO     | DASS21_XAI | Fold 1/5 | precisión=0.8190 | recall=0.8030 | f1=0.7980
+2026-06-21 12:13:20 | INFO     | DASS21_XAI | Fold 2/5 | precisión=0.8499 | recall=0.8499 | f1=0.8499
+2026-06-21 12:13:20 | INFO     | DASS21_XAI | Fold 3/5 | precisión=0.8377 | recall=0.8375 | f1=0.8375
+2026-06-21 12:13:20 | INFO     | DASS21_XAI | Fold 4/5 | precisión=0.8377 | recall=0.8375 | f1=0.8375
+2026-06-21 12:13:20 | INFO     | DASS21_XAI | Fold 5/5 | precisión=0.8429 | recall=0.8375 | f1=0.8369
+2026-06-21 12:13:20 | INFO     | DASS21_XAI | TIMING | RandomForestTrainer.cross_validate | 0.6513 s
+2026-06-21 12:13:20 | INFO     | DASS21_XAI | CV promedio | precisión=0.8374±0.0103 | recall=0.8331±0.0158 | f1=0.8319±0.0177
+2026-06-21 12:13:20 | INFO     | DASS21_XAI | TIMING | RandomForestTrainer.evaluate | 0.0206 s
+2026-06-21 12:13:20 | INFO     | DASS21_XAI | Evaluación | precisión=0.8399 | recall=0.8399 | f1=0.8399
+2026-06-21 12:13:20 | INFO     | DASS21_XAI | F1-Score (0.8399) supera el umbral (0.80). Modo de explicación habilitado.
+2026-06-21 12:13:20 | INFO     | DASS21_XAI | Inicializando SHAP TreeExplainer
+2026-06-21 12:13:20 | INFO     | DASS21_XAI | TIMING | SHAPExplainer.fit | 0.0036 s
+2026-06-21 12:13:20 | INFO     | DASS21_XAI | Pipeline: modelo entrenado y explainer listo (F1=0.8399)
+2026-06-21 12:13:20 | INFO     | DASS21_XAI | TIMING | RandomForestTrainer.predict | 0.0137 s
+2026-06-21 12:13:20 | INFO     | DASS21_XAI | TIMING | PipelineOrchestrator.run_export | 0.0149 s
+2026-06-21 12:13:20 | INFO     | DASS21_XAI | Pipeline: resultados exportados a /tmp/test_export.csv
+2026-06-21 12:13:20 | INFO     | DASS21_XAI | Pipeline: IDLE → CARGANDO
+2026-06-21 12:13:20 | INFO     | DASS21_XAI | Iniciando carga desde: /tmp/test_pipeline_e2e.csv
+2026-06-21 12:13:20 | INFO     | DASS21_XAI | Esquema validado correctamente (21 columnas)
+2026-06-21 12:13:20 | INFO     | DASS21_XAI | TIMING | DASS21Loader.load | 0.0058 s
+2026-06-21 12:13:20 | INFO     | DASS21_XAI | Dataset cargado: 500 filas, 24 columnas
+2026-06-21 12:13:20 | INFO     | DASS21_XAI | Pipeline: CARGANDO → PREPROCESANDO
+2026-06-21 12:13:20 | INFO     | DASS21_XAI | Iniciando limpieza de datos
+2026-06-21 12:13:20 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.clean | 0.0149 s
+2026-06-21 12:13:20 | INFO     | DASS21_XAI | Limpieza completada: 500 filas restantes
+2026-06-21 12:13:20 | INFO     | DASS21_XAI | Iniciando codificación de datos
+2026-06-21 12:13:20 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.encode | 0.0027 s
+2026-06-21 12:13:20 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.split | 0.0024 s
+2026-06-21 12:13:20 | INFO     | DASS21_XAI | Split completado: 400 train / 100 test
+2026-06-21 12:13:20 | INFO     | DASS21_XAI | Pipeline: datos listos (400 train, 100 test)
+2026-06-21 12:13:20 | INFO     | DASS21_XAI | Pipeline: LISTO → ENTRENANDO
+2026-06-21 12:13:20 | INFO     | DASS21_XAI | Iniciando entrenamiento: 400 muestras, 21 características
+2026-06-21 12:13:20 | INFO     | DASS21_XAI | TIMING | RandomForestTrainer.train | 0.1118 s
+2026-06-21 12:13:20 | INFO     | DASS21_XAI | Iniciando validación cruzada: k=5, 400 muestras
+2026-06-21 12:13:21 | INFO     | DASS21_XAI | Fold 1/5 | precisión=0.8190 | recall=0.8030 | f1=0.7980
+2026-06-21 12:13:21 | INFO     | DASS21_XAI | Fold 2/5 | precisión=0.8499 | recall=0.8499 | f1=0.8499
+2026-06-21 12:13:21 | INFO     | DASS21_XAI | Fold 3/5 | precisión=0.8377 | recall=0.8375 | f1=0.8375
+2026-06-21 12:13:21 | INFO     | DASS21_XAI | Fold 4/5 | precisión=0.8377 | recall=0.8375 | f1=0.8375
+2026-06-21 12:13:21 | INFO     | DASS21_XAI | Fold 5/5 | precisión=0.8429 | recall=0.8375 | f1=0.8369
+2026-06-21 12:13:21 | INFO     | DASS21_XAI | TIMING | RandomForestTrainer.cross_validate | 0.6977 s
+2026-06-21 12:13:21 | INFO     | DASS21_XAI | CV promedio | precisión=0.8374±0.0103 | recall=0.8331±0.0158 | f1=0.8319±0.0177
+2026-06-21 12:13:21 | INFO     | DASS21_XAI | TIMING | RandomForestTrainer.evaluate | 0.0215 s
+2026-06-21 12:13:21 | INFO     | DASS21_XAI | Evaluación | precisión=0.8399 | recall=0.8399 | f1=0.8399
+2026-06-21 12:13:21 | INFO     | DASS21_XAI | F1-Score (0.8399) supera el umbral (0.80). Modo de explicación habilitado.
+2026-06-21 12:13:21 | INFO     | DASS21_XAI | Inicializando SHAP TreeExplainer
+2026-06-21 12:13:21 | INFO     | DASS21_XAI | TIMING | SHAPExplainer.fit | 0.0038 s
+2026-06-21 12:13:21 | INFO     | DASS21_XAI | Pipeline: modelo entrenado y explainer listo (F1=0.8399)
+2026-06-21 12:13:21 | INFO     | DASS21_XAI | TIMING | RandomForestTrainer.predict | 0.0149 s
+2026-06-21 12:13:21 | INFO     | DASS21_XAI | TIMING | SHAPExplainer.explain_local | 0.1890 s
+2026-06-21 12:13:21 | INFO     | DASS21_XAI | Inicializando SHAP TreeExplainer
+2026-06-21 12:13:22 | INFO     | DASS21_XAI | TIMING | SHAPExplainer.fit | 0.0041 s
+2026-06-21 12:13:22 | INFO     | DASS21_XAI | Inicializando SHAP TreeExplainer
+2026-06-21 12:13:22 | INFO     | DASS21_XAI | TIMING | SHAPExplainer.fit | 0.0036 s
+2026-06-21 12:13:22 | INFO     | DASS21_XAI | TIMING | SHAPExplainer.explain_local | 0.1902 s
+2026-06-21 12:13:22 | INFO     | DASS21_XAI | Inicializando SHAP TreeExplainer
+2026-06-21 12:13:22 | INFO     | DASS21_XAI | TIMING | SHAPExplainer.fit | 0.0040 s
+2026-06-21 12:13:22 | INFO     | DASS21_XAI | TIMING | SHAPExplainer.explain_local | 0.1889 s
+2026-06-21 12:13:22 | ERROR    | DASS21_XAI | Explainer no inicializado: ejecute fit() primero
+2026-06-21 12:13:22 | INFO     | DASS21_XAI | Inicializando SHAP TreeExplainer
+2026-06-21 12:13:22 | INFO     | DASS21_XAI | TIMING | SHAPExplainer.fit | 0.0037 s
+2026-06-21 12:13:22 | INFO     | DASS21_XAI | TIMING | SHAPExplainer.explain_local | 0.0020 s
+2026-06-21 12:13:35 | INFO     | DASS21_XAI | Pipeline: IDLE → CARGANDO
+2026-06-21 12:13:35 | INFO     | DASS21_XAI | Iniciando carga desde: /tmp/test_pipeline_load.csv
+2026-06-21 12:13:35 | INFO     | DASS21_XAI | Esquema validado correctamente (21 columnas)
+2026-06-21 12:13:35 | INFO     | DASS21_XAI | TIMING | DASS21Loader.load | 0.0122 s
+2026-06-21 12:13:35 | INFO     | DASS21_XAI | Dataset cargado: 500 filas, 24 columnas
+2026-06-21 12:13:35 | INFO     | DASS21_XAI | Pipeline: CARGANDO → PREPROCESANDO
+2026-06-21 12:13:35 | INFO     | DASS21_XAI | Iniciando limpieza de datos
+2026-06-21 12:13:35 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.clean | 0.0201 s
+2026-06-21 12:13:35 | INFO     | DASS21_XAI | Limpieza completada: 500 filas restantes
+2026-06-21 12:13:35 | INFO     | DASS21_XAI | Iniciando codificación de datos
+2026-06-21 12:13:35 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.encode | 0.0040 s
+2026-06-21 12:13:35 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.split | 0.0219 s
+2026-06-21 12:13:35 | INFO     | DASS21_XAI | Split completado: 400 train / 100 test
+2026-06-21 12:13:35 | INFO     | DASS21_XAI | Pipeline: datos listos (400 train, 100 test)
+2026-06-21 12:13:35 | INFO     | DASS21_XAI | Pipeline: IDLE → CARGANDO
+2026-06-21 12:13:35 | INFO     | DASS21_XAI | Iniciando carga desde: /tmp/test_pipeline_train.csv
+2026-06-21 12:13:35 | INFO     | DASS21_XAI | Esquema validado correctamente (21 columnas)
+2026-06-21 12:13:35 | INFO     | DASS21_XAI | TIMING | DASS21Loader.load | 0.0068 s
+2026-06-21 12:13:35 | INFO     | DASS21_XAI | Dataset cargado: 500 filas, 24 columnas
+2026-06-21 12:13:35 | INFO     | DASS21_XAI | Pipeline: CARGANDO → PREPROCESANDO
+2026-06-21 12:13:35 | INFO     | DASS21_XAI | Iniciando limpieza de datos
+2026-06-21 12:13:35 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.clean | 0.0137 s
+2026-06-21 12:13:35 | INFO     | DASS21_XAI | Limpieza completada: 500 filas restantes
+2026-06-21 12:13:35 | INFO     | DASS21_XAI | Iniciando codificación de datos
+2026-06-21 12:13:35 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.encode | 0.0036 s
+2026-06-21 12:13:35 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.split | 0.0027 s
+2026-06-21 12:13:35 | INFO     | DASS21_XAI | Split completado: 400 train / 100 test
+2026-06-21 12:13:35 | INFO     | DASS21_XAI | Pipeline: datos listos (400 train, 100 test)
+2026-06-21 12:13:35 | INFO     | DASS21_XAI | Pipeline: LISTO → ENTRENANDO
+2026-06-21 12:13:35 | INFO     | DASS21_XAI | Iniciando entrenamiento: 400 muestras, 21 características
+2026-06-21 12:13:35 | INFO     | DASS21_XAI | TIMING | RandomForestTrainer.train | 0.1349 s
+2026-06-21 12:13:35 | INFO     | DASS21_XAI | Iniciando validación cruzada: k=5, 400 muestras
+2026-06-21 12:13:36 | INFO     | DASS21_XAI | Fold 1/5 | precisión=0.8190 | recall=0.8030 | f1=0.7980
+2026-06-21 12:13:36 | INFO     | DASS21_XAI | Fold 2/5 | precisión=0.8499 | recall=0.8499 | f1=0.8499
+2026-06-21 12:13:36 | INFO     | DASS21_XAI | Fold 3/5 | precisión=0.8377 | recall=0.8375 | f1=0.8375
+2026-06-21 12:13:36 | INFO     | DASS21_XAI | Fold 4/5 | precisión=0.8377 | recall=0.8375 | f1=0.8375
+2026-06-21 12:13:36 | INFO     | DASS21_XAI | Fold 5/5 | precisión=0.8429 | recall=0.8375 | f1=0.8369
+2026-06-21 12:13:36 | INFO     | DASS21_XAI | TIMING | RandomForestTrainer.cross_validate | 0.6752 s
+2026-06-21 12:13:36 | INFO     | DASS21_XAI | CV promedio | precisión=0.8374±0.0103 | recall=0.8331±0.0158 | f1=0.8319±0.0177
+2026-06-21 12:13:36 | INFO     | DASS21_XAI | TIMING | RandomForestTrainer.evaluate | 0.0218 s
+2026-06-21 12:13:36 | INFO     | DASS21_XAI | Evaluación | precisión=0.8399 | recall=0.8399 | f1=0.8399
+2026-06-21 12:13:36 | INFO     | DASS21_XAI | F1-Score (0.8399) supera el umbral (0.80). Modo de explicación habilitado.
+2026-06-21 12:13:36 | INFO     | DASS21_XAI | Inicializando SHAP TreeExplainer
+2026-06-21 12:13:36 | INFO     | DASS21_XAI | TIMING | SHAPExplainer.fit | 0.0037 s
+2026-06-21 12:13:36 | INFO     | DASS21_XAI | Pipeline: modelo entrenado y explainer listo (F1=0.8399)
+2026-06-21 12:13:36 | ERROR    | DASS21_XAI | No hay datos: ejecute run_load() primero
+2026-06-21 12:13:36 | ERROR    | DASS21_XAI | Pipeline en estado ENTRENANDO: predicción bloqueada
+2026-06-21 12:13:36 | ERROR    | DASS21_XAI | Modelo no entrenado: ejecute run_train() primero
+2026-06-21 12:13:36 | ERROR    | DASS21_XAI | Pipeline en estado LISTO: explicaciones no disponibles
+2026-06-21 12:13:36 | INFO     | DASS21_XAI | Pipeline: IDLE → CARGANDO
+2026-06-21 12:13:36 | INFO     | DASS21_XAI | Iniciando carga desde: /tmp/test_transitions.csv
+2026-06-21 12:13:36 | INFO     | DASS21_XAI | Esquema validado correctamente (21 columnas)
+2026-06-21 12:13:36 | INFO     | DASS21_XAI | TIMING | DASS21Loader.load | 0.0059 s
+2026-06-21 12:13:36 | INFO     | DASS21_XAI | Dataset cargado: 500 filas, 24 columnas
+2026-06-21 12:13:36 | INFO     | DASS21_XAI | Pipeline: CARGANDO → PREPROCESANDO
+2026-06-21 12:13:36 | INFO     | DASS21_XAI | Iniciando limpieza de datos
+2026-06-21 12:13:36 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.clean | 0.0156 s
+2026-06-21 12:13:36 | INFO     | DASS21_XAI | Limpieza completada: 500 filas restantes
+2026-06-21 12:13:36 | INFO     | DASS21_XAI | Iniciando codificación de datos
+2026-06-21 12:13:36 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.encode | 0.0028 s
+2026-06-21 12:13:36 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.split | 0.0025 s
+2026-06-21 12:13:36 | INFO     | DASS21_XAI | Split completado: 400 train / 100 test
+2026-06-21 12:13:36 | INFO     | DASS21_XAI | Pipeline: datos listos (400 train, 100 test)
+2026-06-21 12:13:36 | INFO     | DASS21_XAI | Pipeline: IDLE → CARGANDO
+2026-06-21 12:13:36 | INFO     | DASS21_XAI | Iniciando carga desde: /tmp/test_pipeline_export.csv
+2026-06-21 12:13:36 | INFO     | DASS21_XAI | Esquema validado correctamente (21 columnas)
+2026-06-21 12:13:36 | INFO     | DASS21_XAI | TIMING | DASS21Loader.load | 0.0059 s
+2026-06-21 12:13:36 | INFO     | DASS21_XAI | Dataset cargado: 500 filas, 24 columnas
+2026-06-21 12:13:36 | INFO     | DASS21_XAI | Pipeline: CARGANDO → PREPROCESANDO
+2026-06-21 12:13:36 | INFO     | DASS21_XAI | Iniciando limpieza de datos
+2026-06-21 12:13:36 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.clean | 0.0147 s
+2026-06-21 12:13:36 | INFO     | DASS21_XAI | Limpieza completada: 500 filas restantes
+2026-06-21 12:13:36 | INFO     | DASS21_XAI | Iniciando codificación de datos
+2026-06-21 12:13:36 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.encode | 0.0027 s
+2026-06-21 12:13:36 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.split | 0.0025 s
+2026-06-21 12:13:36 | INFO     | DASS21_XAI | Split completado: 400 train / 100 test
+2026-06-21 12:13:36 | INFO     | DASS21_XAI | Pipeline: datos listos (400 train, 100 test)
+2026-06-21 12:13:36 | INFO     | DASS21_XAI | Pipeline: LISTO → ENTRENANDO
+2026-06-21 12:13:36 | INFO     | DASS21_XAI | Iniciando entrenamiento: 400 muestras, 21 características
+2026-06-21 12:13:36 | INFO     | DASS21_XAI | TIMING | RandomForestTrainer.train | 0.1209 s
+2026-06-21 12:13:36 | INFO     | DASS21_XAI | Iniciando validación cruzada: k=5, 400 muestras
+2026-06-21 12:13:37 | INFO     | DASS21_XAI | Fold 1/5 | precisión=0.8190 | recall=0.8030 | f1=0.7980
+2026-06-21 12:13:37 | INFO     | DASS21_XAI | Fold 2/5 | precisión=0.8499 | recall=0.8499 | f1=0.8499
+2026-06-21 12:13:37 | INFO     | DASS21_XAI | Fold 3/5 | precisión=0.8377 | recall=0.8375 | f1=0.8375
+2026-06-21 12:13:37 | INFO     | DASS21_XAI | Fold 4/5 | precisión=0.8377 | recall=0.8375 | f1=0.8375
+2026-06-21 12:13:37 | INFO     | DASS21_XAI | Fold 5/5 | precisión=0.8429 | recall=0.8375 | f1=0.8369
+2026-06-21 12:13:37 | INFO     | DASS21_XAI | TIMING | RandomForestTrainer.cross_validate | 0.6467 s
+2026-06-21 12:13:37 | INFO     | DASS21_XAI | CV promedio | precisión=0.8374±0.0103 | recall=0.8331±0.0158 | f1=0.8319±0.0177
+2026-06-21 12:13:37 | INFO     | DASS21_XAI | TIMING | RandomForestTrainer.evaluate | 0.0214 s
+2026-06-21 12:13:37 | INFO     | DASS21_XAI | Evaluación | precisión=0.8399 | recall=0.8399 | f1=0.8399
+2026-06-21 12:13:37 | INFO     | DASS21_XAI | F1-Score (0.8399) supera el umbral (0.80). Modo de explicación habilitado.
+2026-06-21 12:13:37 | INFO     | DASS21_XAI | Inicializando SHAP TreeExplainer
+2026-06-21 12:13:37 | INFO     | DASS21_XAI | TIMING | SHAPExplainer.fit | 0.0062 s
+2026-06-21 12:13:37 | INFO     | DASS21_XAI | Pipeline: modelo entrenado y explainer listo (F1=0.8399)
+2026-06-21 12:13:37 | INFO     | DASS21_XAI | TIMING | RandomForestTrainer.predict | 0.0161 s
+2026-06-21 12:13:37 | INFO     | DASS21_XAI | TIMING | PipelineOrchestrator.run_export | 0.0197 s
+2026-06-21 12:13:37 | INFO     | DASS21_XAI | Pipeline: resultados exportados a /tmp/test_export.csv
+2026-06-21 12:13:37 | INFO     | DASS21_XAI | Pipeline: IDLE → CARGANDO
+2026-06-21 12:13:37 | INFO     | DASS21_XAI | Iniciando carga desde: /tmp/test_pipeline_e2e.csv
+2026-06-21 12:13:37 | INFO     | DASS21_XAI | Esquema validado correctamente (21 columnas)
+2026-06-21 12:13:37 | INFO     | DASS21_XAI | TIMING | DASS21Loader.load | 0.0068 s
+2026-06-21 12:13:37 | INFO     | DASS21_XAI | Dataset cargado: 500 filas, 24 columnas
+2026-06-21 12:13:37 | INFO     | DASS21_XAI | Pipeline: CARGANDO → PREPROCESANDO
+2026-06-21 12:13:37 | INFO     | DASS21_XAI | Iniciando limpieza de datos
+2026-06-21 12:13:37 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.clean | 0.0161 s
+2026-06-21 12:13:37 | INFO     | DASS21_XAI | Limpieza completada: 500 filas restantes
+2026-06-21 12:13:37 | INFO     | DASS21_XAI | Iniciando codificación de datos
+2026-06-21 12:13:37 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.encode | 0.0028 s
+2026-06-21 12:13:37 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.split | 0.0031 s
+2026-06-21 12:13:37 | INFO     | DASS21_XAI | Split completado: 400 train / 100 test
+2026-06-21 12:13:37 | INFO     | DASS21_XAI | Pipeline: datos listos (400 train, 100 test)
+2026-06-21 12:13:37 | INFO     | DASS21_XAI | Pipeline: LISTO → ENTRENANDO
+2026-06-21 12:13:37 | INFO     | DASS21_XAI | Iniciando entrenamiento: 400 muestras, 21 características
+2026-06-21 12:13:37 | INFO     | DASS21_XAI | TIMING | RandomForestTrainer.train | 0.1143 s
+2026-06-21 12:13:37 | INFO     | DASS21_XAI | Iniciando validación cruzada: k=5, 400 muestras
+2026-06-21 12:13:37 | INFO     | DASS21_XAI | Fold 1/5 | precisión=0.8190 | recall=0.8030 | f1=0.7980
+2026-06-21 12:13:37 | INFO     | DASS21_XAI | Fold 2/5 | precisión=0.8499 | recall=0.8499 | f1=0.8499
+2026-06-21 12:13:38 | INFO     | DASS21_XAI | Fold 3/5 | precisión=0.8377 | recall=0.8375 | f1=0.8375
+2026-06-21 12:13:38 | INFO     | DASS21_XAI | Fold 4/5 | precisión=0.8377 | recall=0.8375 | f1=0.8375
+2026-06-21 12:13:38 | INFO     | DASS21_XAI | Fold 5/5 | precisión=0.8429 | recall=0.8375 | f1=0.8369
+2026-06-21 12:13:38 | INFO     | DASS21_XAI | TIMING | RandomForestTrainer.cross_validate | 0.6078 s
+2026-06-21 12:13:38 | INFO     | DASS21_XAI | CV promedio | precisión=0.8374±0.0103 | recall=0.8331±0.0158 | f1=0.8319±0.0177
+2026-06-21 12:13:38 | INFO     | DASS21_XAI | TIMING | RandomForestTrainer.evaluate | 0.0200 s
+2026-06-21 12:13:38 | INFO     | DASS21_XAI | Evaluación | precisión=0.8399 | recall=0.8399 | f1=0.8399
+2026-06-21 12:13:38 | INFO     | DASS21_XAI | F1-Score (0.8399) supera el umbral (0.80). Modo de explicación habilitado.
+2026-06-21 12:13:38 | INFO     | DASS21_XAI | Inicializando SHAP TreeExplainer
+2026-06-21 12:13:38 | INFO     | DASS21_XAI | TIMING | SHAPExplainer.fit | 0.0029 s
+2026-06-21 12:13:38 | INFO     | DASS21_XAI | Pipeline: modelo entrenado y explainer listo (F1=0.8399)
+2026-06-21 12:13:38 | INFO     | DASS21_XAI | TIMING | RandomForestTrainer.predict | 0.0141 s
+2026-06-21 12:13:38 | INFO     | DASS21_XAI | TIMING | SHAPExplainer.explain_local | 0.1587 s
+2026-06-21 12:13:38 | INFO     | DASS21_XAI | Inicializando SHAP TreeExplainer
+2026-06-21 12:13:38 | INFO     | DASS21_XAI | TIMING | SHAPExplainer.fit | 0.0029 s
+2026-06-21 12:13:38 | INFO     | DASS21_XAI | Inicializando SHAP TreeExplainer
+2026-06-21 12:13:38 | INFO     | DASS21_XAI | TIMING | SHAPExplainer.fit | 0.0031 s
+2026-06-21 12:13:38 | INFO     | DASS21_XAI | TIMING | SHAPExplainer.explain_local | 0.1587 s
+2026-06-21 12:13:38 | INFO     | DASS21_XAI | Inicializando SHAP TreeExplainer
+2026-06-21 12:13:38 | INFO     | DASS21_XAI | TIMING | SHAPExplainer.fit | 0.0033 s
+2026-06-21 12:13:38 | INFO     | DASS21_XAI | TIMING | SHAPExplainer.explain_local | 0.1583 s
+2026-06-21 12:13:38 | ERROR    | DASS21_XAI | Explainer no inicializado: ejecute fit() primero
+2026-06-21 12:13:38 | INFO     | DASS21_XAI | Inicializando SHAP TreeExplainer
+2026-06-21 12:13:38 | INFO     | DASS21_XAI | TIMING | SHAPExplainer.fit | 0.0040 s
+2026-06-21 12:13:38 | INFO     | DASS21_XAI | TIMING | SHAPExplainer.explain_local | 0.0018 s
+2026-06-21 12:51:36 | INFO     | DASS21_XAI | Pipeline: IDLE → CARGANDO
+2026-06-21 12:51:36 | INFO     | DASS21_XAI | Iniciando carga desde: /tmp/test_pipeline_load.csv
+2026-06-21 12:51:36 | INFO     | DASS21_XAI | Esquema validado correctamente (21 columnas)
+2026-06-21 12:51:36 | INFO     | DASS21_XAI | TIMING | DASS21Loader.load | 0.0337 s
+2026-06-21 12:51:36 | INFO     | DASS21_XAI | Dataset cargado: 500 filas, 24 columnas
+2026-06-21 12:51:36 | INFO     | DASS21_XAI | Pipeline: CARGANDO → PREPROCESANDO
+2026-06-21 12:51:36 | INFO     | DASS21_XAI | Iniciando limpieza de datos
+2026-06-21 12:51:36 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.clean | 0.0515 s
+2026-06-21 12:51:36 | INFO     | DASS21_XAI | Limpieza completada: 500 filas restantes
+2026-06-21 12:51:36 | INFO     | DASS21_XAI | Iniciando codificación de datos
+2026-06-21 12:51:36 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.encode | 0.0106 s
+2026-06-21 12:51:36 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.split | 0.0371 s
+2026-06-21 12:51:36 | INFO     | DASS21_XAI | Split completado: 400 train / 100 test
+2026-06-21 12:51:36 | INFO     | DASS21_XAI | Pipeline: datos listos (400 train, 100 test)
+2026-06-21 12:51:36 | INFO     | DASS21_XAI | Pipeline: IDLE → CARGANDO
+2026-06-21 12:51:36 | INFO     | DASS21_XAI | Iniciando carga desde: /tmp/test_pipeline_train.csv
+2026-06-21 12:51:36 | INFO     | DASS21_XAI | Esquema validado correctamente (21 columnas)
+2026-06-21 12:51:36 | INFO     | DASS21_XAI | TIMING | DASS21Loader.load | 0.0100 s
+2026-06-21 12:51:36 | INFO     | DASS21_XAI | Dataset cargado: 500 filas, 24 columnas
+2026-06-21 12:51:36 | INFO     | DASS21_XAI | Pipeline: CARGANDO → PREPROCESANDO
+2026-06-21 12:51:36 | INFO     | DASS21_XAI | Iniciando limpieza de datos
+2026-06-21 12:51:36 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.clean | 0.0270 s
+2026-06-21 12:51:36 | INFO     | DASS21_XAI | Limpieza completada: 500 filas restantes
+2026-06-21 12:51:36 | INFO     | DASS21_XAI | Iniciando codificación de datos
+2026-06-21 12:51:36 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.encode | 0.0048 s
+2026-06-21 12:51:36 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.split | 0.0061 s
+2026-06-21 12:51:36 | INFO     | DASS21_XAI | Split completado: 400 train / 100 test
+2026-06-21 12:51:36 | INFO     | DASS21_XAI | Pipeline: datos listos (400 train, 100 test)
+2026-06-21 12:51:36 | INFO     | DASS21_XAI | Pipeline: PREPROCESANDO → ENTRENANDO
+2026-06-21 12:51:36 | INFO     | DASS21_XAI | Iniciando entrenamiento: 400 muestras, 21 características
+2026-06-21 12:51:36 | INFO     | DASS21_XAI | TIMING | RandomForestTrainer.train | 0.2142 s
+2026-06-21 12:51:36 | INFO     | DASS21_XAI | Iniciando validación cruzada: k=5, 400 muestras
+2026-06-21 12:51:36 | INFO     | DASS21_XAI | Fold 1/5 | precisión=0.8190 | recall=0.8030 | f1=0.7980
+2026-06-21 12:51:37 | INFO     | DASS21_XAI | Fold 2/5 | precisión=0.8499 | recall=0.8499 | f1=0.8499
+2026-06-21 12:51:37 | INFO     | DASS21_XAI | Fold 3/5 | precisión=0.8377 | recall=0.8375 | f1=0.8375
+2026-06-21 12:51:37 | INFO     | DASS21_XAI | Fold 4/5 | precisión=0.8377 | recall=0.8375 | f1=0.8375
+2026-06-21 12:51:37 | INFO     | DASS21_XAI | Fold 5/5 | precisión=0.8429 | recall=0.8375 | f1=0.8369
+2026-06-21 12:51:37 | INFO     | DASS21_XAI | TIMING | RandomForestTrainer.cross_validate | 1.2175 s
+2026-06-21 12:51:37 | INFO     | DASS21_XAI | CV promedio | precisión=0.8374±0.0103 | recall=0.8331±0.0158 | f1=0.8319±0.0177
+2026-06-21 12:51:37 | INFO     | DASS21_XAI | TIMING | RandomForestTrainer.evaluate | 0.0409 s
+2026-06-21 12:51:37 | INFO     | DASS21_XAI | Evaluación | precisión=0.8399 | recall=0.8399 | f1=0.8399
+2026-06-21 12:51:37 | INFO     | DASS21_XAI | F1-Score (0.8399) supera el umbral (0.80). Modo de explicación habilitado.
+2026-06-21 12:51:37 | INFO     | DASS21_XAI | Inicializando SHAP TreeExplainer
+2026-06-21 12:51:37 | INFO     | DASS21_XAI | TIMING | SHAPExplainer.fit | 0.0075 s
+2026-06-21 12:51:37 | INFO     | DASS21_XAI | Pipeline: modelo entrenado y explainer listo (F1=0.8399)
+2026-06-21 12:51:37 | ERROR    | DASS21_XAI | No hay datos: ejecute run_load() primero
+2026-06-21 12:51:37 | ERROR    | DASS21_XAI | Pipeline en estado ENTRENANDO: predicción bloqueada
+2026-06-21 12:51:37 | ERROR    | DASS21_XAI | Modelo no entrenado: ejecute run_train() primero
+2026-06-21 12:51:37 | ERROR    | DASS21_XAI | Pipeline en estado IDLE: explicaciones no disponibles
+2026-06-21 12:51:37 | INFO     | DASS21_XAI | Pipeline: IDLE → CARGANDO
+2026-06-21 12:51:37 | INFO     | DASS21_XAI | Iniciando carga desde: /tmp/test_transitions.csv
+2026-06-21 12:51:37 | INFO     | DASS21_XAI | Esquema validado correctamente (21 columnas)
+2026-06-21 12:51:37 | INFO     | DASS21_XAI | TIMING | DASS21Loader.load | 0.0147 s
+2026-06-21 12:51:37 | INFO     | DASS21_XAI | Dataset cargado: 500 filas, 24 columnas
+2026-06-21 12:51:37 | INFO     | DASS21_XAI | Pipeline: CARGANDO → PREPROCESANDO
+2026-06-21 12:51:37 | INFO     | DASS21_XAI | Iniciando limpieza de datos
+2026-06-21 12:51:37 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.clean | 0.0300 s
+2026-06-21 12:51:37 | INFO     | DASS21_XAI | Limpieza completada: 500 filas restantes
+2026-06-21 12:51:37 | INFO     | DASS21_XAI | Iniciando codificación de datos
+2026-06-21 12:51:37 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.encode | 0.0055 s
+2026-06-21 12:51:37 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.split | 0.0042 s
+2026-06-21 12:51:37 | INFO     | DASS21_XAI | Split completado: 400 train / 100 test
+2026-06-21 12:51:37 | INFO     | DASS21_XAI | Pipeline: datos listos (400 train, 100 test)
+2026-06-21 12:51:37 | INFO     | DASS21_XAI | Pipeline: IDLE → CARGANDO
+2026-06-21 12:51:37 | INFO     | DASS21_XAI | Iniciando carga desde: /tmp/test_pipeline_export.csv
+2026-06-21 12:51:37 | INFO     | DASS21_XAI | Esquema validado correctamente (21 columnas)
+2026-06-21 12:51:37 | INFO     | DASS21_XAI | TIMING | DASS21Loader.load | 0.0103 s
+2026-06-21 12:51:37 | INFO     | DASS21_XAI | Dataset cargado: 500 filas, 24 columnas
+2026-06-21 12:51:37 | INFO     | DASS21_XAI | Pipeline: CARGANDO → PREPROCESANDO
+2026-06-21 12:51:37 | INFO     | DASS21_XAI | Iniciando limpieza de datos
+2026-06-21 12:51:37 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.clean | 0.0301 s
+2026-06-21 12:51:37 | INFO     | DASS21_XAI | Limpieza completada: 500 filas restantes
+2026-06-21 12:51:37 | INFO     | DASS21_XAI | Iniciando codificación de datos
+2026-06-21 12:51:37 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.encode | 0.0061 s
+2026-06-21 12:51:37 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.split | 0.0044 s
+2026-06-21 12:51:37 | INFO     | DASS21_XAI | Split completado: 400 train / 100 test
+2026-06-21 12:51:37 | INFO     | DASS21_XAI | Pipeline: datos listos (400 train, 100 test)
+2026-06-21 12:51:37 | INFO     | DASS21_XAI | Pipeline: PREPROCESANDO → ENTRENANDO
+2026-06-21 12:51:37 | INFO     | DASS21_XAI | Iniciando entrenamiento: 400 muestras, 21 características
+2026-06-21 12:51:38 | INFO     | DASS21_XAI | TIMING | RandomForestTrainer.train | 0.1897 s
+2026-06-21 12:51:38 | INFO     | DASS21_XAI | Iniciando validación cruzada: k=5, 400 muestras
+2026-06-21 12:51:38 | INFO     | DASS21_XAI | Fold 1/5 | precisión=0.8190 | recall=0.8030 | f1=0.7980
+2026-06-21 12:51:38 | INFO     | DASS21_XAI | Fold 2/5 | precisión=0.8499 | recall=0.8499 | f1=0.8499
+2026-06-21 12:51:38 | INFO     | DASS21_XAI | Fold 3/5 | precisión=0.8377 | recall=0.8375 | f1=0.8375
+2026-06-21 12:51:39 | INFO     | DASS21_XAI | Fold 4/5 | precisión=0.8377 | recall=0.8375 | f1=0.8375
+2026-06-21 12:51:39 | INFO     | DASS21_XAI | Fold 5/5 | precisión=0.8429 | recall=0.8375 | f1=0.8369
+2026-06-21 12:51:39 | INFO     | DASS21_XAI | TIMING | RandomForestTrainer.cross_validate | 1.1840 s
+2026-06-21 12:51:39 | INFO     | DASS21_XAI | CV promedio | precisión=0.8374±0.0103 | recall=0.8331±0.0158 | f1=0.8319±0.0177
+2026-06-21 12:51:39 | INFO     | DASS21_XAI | TIMING | RandomForestTrainer.evaluate | 0.0417 s
+2026-06-21 12:51:39 | INFO     | DASS21_XAI | Evaluación | precisión=0.8399 | recall=0.8399 | f1=0.8399
+2026-06-21 12:51:39 | INFO     | DASS21_XAI | F1-Score (0.8399) supera el umbral (0.80). Modo de explicación habilitado.
+2026-06-21 12:51:39 | INFO     | DASS21_XAI | Inicializando SHAP TreeExplainer
+2026-06-21 12:51:39 | INFO     | DASS21_XAI | TIMING | SHAPExplainer.fit | 0.0052 s
+2026-06-21 12:51:39 | INFO     | DASS21_XAI | Pipeline: modelo entrenado y explainer listo (F1=0.8399)
+2026-06-21 12:51:39 | INFO     | DASS21_XAI | TIMING | RandomForestTrainer.predict | 0.0279 s
+2026-06-21 12:51:39 | INFO     | DASS21_XAI | TIMING | ReportExporter.export_predictions | 0.0034 s
+2026-06-21 12:51:39 | INFO     | DASS21_XAI | Predicciones exportadas a: /tmp/test_export.csv
+2026-06-21 12:51:39 | INFO     | DASS21_XAI | TIMING | SHAPExplainer.explain_local | 0.2764 s
+2026-06-21 12:51:39 | INFO     | DASS21_XAI | TIMING | ReportExporter.export_shap_values | 0.0080 s
+2026-06-21 12:51:39 | INFO     | DASS21_XAI | Valores SHAP exportados a: /tmp/test_export_shap.csv
+2026-06-21 12:51:39 | INFO     | DASS21_XAI | TIMING | ReportExporter.export_combined | 0.0311 s
+2026-06-21 12:51:39 | INFO     | DASS21_XAI | Reporte combinado exportado a: /tmp/test_export_report.json
+2026-06-21 12:51:39 | INFO     | DASS21_XAI | Pipeline: resultados exportados a /tmp/test_export_report.json
+2026-06-21 12:51:39 | INFO     | DASS21_XAI | Pipeline: IDLE → CARGANDO
+2026-06-21 12:51:39 | INFO     | DASS21_XAI | Iniciando carga desde: /tmp/test_pipeline_e2e.csv
+2026-06-21 12:51:39 | INFO     | DASS21_XAI | Esquema validado correctamente (21 columnas)
+2026-06-21 12:51:39 | INFO     | DASS21_XAI | TIMING | DASS21Loader.load | 0.0108 s
+2026-06-21 12:51:39 | INFO     | DASS21_XAI | Dataset cargado: 500 filas, 24 columnas
+2026-06-21 12:51:39 | INFO     | DASS21_XAI | Pipeline: CARGANDO → PREPROCESANDO
+2026-06-21 12:51:39 | INFO     | DASS21_XAI | Iniciando limpieza de datos
+2026-06-21 12:51:39 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.clean | 0.0244 s
+2026-06-21 12:51:39 | INFO     | DASS21_XAI | Limpieza completada: 500 filas restantes
+2026-06-21 12:51:39 | INFO     | DASS21_XAI | Iniciando codificación de datos
+2026-06-21 12:51:39 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.encode | 0.0050 s
+2026-06-21 12:51:39 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.split | 0.0045 s
+2026-06-21 12:51:39 | INFO     | DASS21_XAI | Split completado: 400 train / 100 test
+2026-06-21 12:51:39 | INFO     | DASS21_XAI | Pipeline: datos listos (400 train, 100 test)
+2026-06-21 12:51:39 | INFO     | DASS21_XAI | Pipeline: PREPROCESANDO → ENTRENANDO
+2026-06-21 12:51:39 | INFO     | DASS21_XAI | Iniciando entrenamiento: 400 muestras, 21 características
+2026-06-21 12:51:39 | INFO     | DASS21_XAI | TIMING | RandomForestTrainer.train | 0.1847 s
+2026-06-21 12:51:39 | INFO     | DASS21_XAI | Iniciando validación cruzada: k=5, 400 muestras
+2026-06-21 12:51:40 | INFO     | DASS21_XAI | Fold 1/5 | precisión=0.8190 | recall=0.8030 | f1=0.7980
+2026-06-21 12:51:40 | INFO     | DASS21_XAI | Fold 2/5 | precisión=0.8499 | recall=0.8499 | f1=0.8499
+2026-06-21 12:51:40 | INFO     | DASS21_XAI | Fold 3/5 | precisión=0.8377 | recall=0.8375 | f1=0.8375
+2026-06-21 12:51:41 | INFO     | DASS21_XAI | Fold 4/5 | precisión=0.8377 | recall=0.8375 | f1=0.8375
+2026-06-21 12:51:41 | INFO     | DASS21_XAI | Fold 5/5 | precisión=0.8429 | recall=0.8375 | f1=0.8369
+2026-06-21 12:51:41 | INFO     | DASS21_XAI | TIMING | RandomForestTrainer.cross_validate | 1.5962 s
+2026-06-21 12:51:41 | INFO     | DASS21_XAI | CV promedio | precisión=0.8374±0.0103 | recall=0.8331±0.0158 | f1=0.8319±0.0177
+2026-06-21 12:51:41 | INFO     | DASS21_XAI | TIMING | RandomForestTrainer.evaluate | 0.0438 s
+2026-06-21 12:51:41 | INFO     | DASS21_XAI | Evaluación | precisión=0.8399 | recall=0.8399 | f1=0.8399
+2026-06-21 12:51:41 | INFO     | DASS21_XAI | F1-Score (0.8399) supera el umbral (0.80). Modo de explicación habilitado.
+2026-06-21 12:51:41 | INFO     | DASS21_XAI | Inicializando SHAP TreeExplainer
+2026-06-21 12:51:41 | INFO     | DASS21_XAI | TIMING | SHAPExplainer.fit | 0.0116 s
+2026-06-21 12:51:41 | INFO     | DASS21_XAI | Pipeline: modelo entrenado y explainer listo (F1=0.8399)
+2026-06-21 12:51:41 | INFO     | DASS21_XAI | TIMING | RandomForestTrainer.predict | 0.0319 s
+2026-06-21 12:51:41 | INFO     | DASS21_XAI | TIMING | SHAPExplainer.explain_local | 0.3848 s
+2026-06-21 12:51:41 | INFO     | DASS21_XAI | Pipeline: IDLE → CARGANDO
+2026-06-21 12:51:41 | INFO     | DASS21_XAI | Iniciando carga desde: /tmp/test_pipeline_export_empty.csv
+2026-06-21 12:51:42 | INFO     | DASS21_XAI | Esquema validado correctamente (21 columnas)
+2026-06-21 12:51:42 | INFO     | DASS21_XAI | TIMING | DASS21Loader.load | 0.0146 s
+2026-06-21 12:51:42 | INFO     | DASS21_XAI | Dataset cargado: 500 filas, 24 columnas
+2026-06-21 12:51:42 | INFO     | DASS21_XAI | Pipeline: CARGANDO → PREPROCESANDO
+2026-06-21 12:51:42 | INFO     | DASS21_XAI | Iniciando limpieza de datos
+2026-06-21 12:51:42 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.clean | 0.0320 s
+2026-06-21 12:51:42 | INFO     | DASS21_XAI | Limpieza completada: 500 filas restantes
+2026-06-21 12:51:42 | INFO     | DASS21_XAI | Iniciando codificación de datos
+2026-06-21 12:51:42 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.encode | 0.0074 s
+2026-06-21 12:51:42 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.split | 0.0048 s
+2026-06-21 12:51:42 | INFO     | DASS21_XAI | Split completado: 400 train / 100 test
+2026-06-21 12:51:42 | INFO     | DASS21_XAI | Pipeline: datos listos (400 train, 100 test)
+2026-06-21 12:51:42 | WARNING  | DASS21_XAI | Pipeline en estado PREPROCESANDO: no hay resultados para exportar
+2026-06-21 12:51:42 | INFO     | DASS21_XAI | Pipeline: IDLE → CARGANDO
+2026-06-21 12:51:42 | INFO     | DASS21_XAI | Iniciando carga desde: /tmp/test_exporter_composition.csv
+2026-06-21 12:51:42 | INFO     | DASS21_XAI | Esquema validado correctamente (21 columnas)
+2026-06-21 12:51:42 | INFO     | DASS21_XAI | TIMING | DASS21Loader.load | 0.0115 s
+2026-06-21 12:51:42 | INFO     | DASS21_XAI | Dataset cargado: 500 filas, 24 columnas
+2026-06-21 12:51:42 | INFO     | DASS21_XAI | Pipeline: CARGANDO → PREPROCESANDO
+2026-06-21 12:51:42 | INFO     | DASS21_XAI | Iniciando limpieza de datos
+2026-06-21 12:51:42 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.clean | 0.0265 s
+2026-06-21 12:51:42 | INFO     | DASS21_XAI | Limpieza completada: 500 filas restantes
+2026-06-21 12:51:42 | INFO     | DASS21_XAI | Iniciando codificación de datos
+2026-06-21 12:51:42 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.encode | 0.0047 s
+2026-06-21 12:51:42 | INFO     | DASS21_XAI | TIMING | DataPreprocessor.split | 0.0039 s
+2026-06-21 12:51:42 | INFO     | DASS21_XAI | Split completado: 400 train / 100 test
+2026-06-21 12:51:42 | INFO     | DASS21_XAI | Pipeline: datos listos (400 train, 100 test)
+2026-06-21 12:51:42 | INFO     | DASS21_XAI | Pipeline: PREPROCESANDO → ENTRENANDO
+2026-06-21 12:51:42 | INFO     | DASS21_XAI | Iniciando entrenamiento: 400 muestras, 21 características
+2026-06-21 12:51:42 | INFO     | DASS21_XAI | TIMING | RandomForestTrainer.train | 0.1825 s
+2026-06-21 12:51:42 | INFO     | DASS21_XAI | Iniciando validación cruzada: k=5, 400 muestras
+2026-06-21 12:51:42 | INFO     | DASS21_XAI | Fold 1/5 | precisión=0.8190 | recall=0.8030 | f1=0.7980
+2026-06-21 12:51:42 | INFO     | DASS21_XAI | Fold 2/5 | precisión=0.8499 | recall=0.8499 | f1=0.8499
+2026-06-21 12:51:42 | INFO     | DASS21_XAI | Fold 3/5 | precisión=0.8377 | recall=0.8375 | f1=0.8375
+2026-06-21 12:51:43 | INFO     | DASS21_XAI | Fold 4/5 | precisión=0.8377 | recall=0.8375 | f1=0.8375
+2026-06-21 12:51:43 | INFO     | DASS21_XAI | Fold 5/5 | precisión=0.8429 | recall=0.8375 | f1=0.8369
+2026-06-21 12:51:43 | INFO     | DASS21_XAI | TIMING | RandomForestTrainer.cross_validate | 1.1502 s
+2026-06-21 12:51:43 | INFO     | DASS21_XAI | CV promedio | precisión=0.8374±0.0103 | recall=0.8331±0.0158 | f1=0.8319±0.0177
+2026-06-21 12:51:43 | INFO     | DASS21_XAI | TIMING | RandomForestTrainer.evaluate | 0.0493 s
+2026-06-21 12:51:43 | INFO     | DASS21_XAI | Evaluación | precisión=0.8399 | recall=0.8399 | f1=0.8399
+2026-06-21 12:51:43 | INFO     | DASS21_XAI | F1-Score (0.8399) supera el umbral (0.80). Modo de explicación habilitado.
+2026-06-21 12:51:43 | INFO     | DASS21_XAI | Inicializando SHAP TreeExplainer
+2026-06-21 12:51:43 | INFO     | DASS21_XAI | TIMING | SHAPExplainer.fit | 0.0062 s
+2026-06-21 12:51:43 | INFO     | DASS21_XAI | Pipeline: modelo entrenado y explainer listo (F1=0.8399)
+2026-06-21 12:51:43 | INFO     | DASS21_XAI | Inicializando SHAP TreeExplainer
+2026-06-21 12:51:43 | INFO     | DASS21_XAI | TIMING | SHAPExplainer.fit | 0.0086 s
+2026-06-21 12:51:43 | INFO     | DASS21_XAI | Inicializando SHAP TreeExplainer
+2026-06-21 12:51:43 | INFO     | DASS21_XAI | TIMING | SHAPExplainer.fit | 0.0073 s
+2026-06-21 12:51:44 | INFO     | DASS21_XAI | TIMING | SHAPExplainer.explain_local | 0.3033 s
+2026-06-21 12:51:44 | INFO     | DASS21_XAI | Inicializando SHAP TreeExplainer
+2026-06-21 12:51:44 | INFO     | DASS21_XAI | TIMING | SHAPExplainer.fit | 0.0056 s
+2026-06-21 12:51:44 | INFO     | DASS21_XAI | TIMING | SHAPExplainer.explain_local | 0.2573 s
+2026-06-21 12:51:44 | ERROR    | DASS21_XAI | Explainer no inicializado: ejecute fit() primero
+2026-06-21 12:51:44 | INFO     | DASS21_XAI | Inicializando SHAP TreeExplainer
+2026-06-21 12:51:44 | INFO     | DASS21_XAI | TIMING | SHAPExplainer.fit | 0.0039 s
+2026-06-21 12:51:44 | INFO     | DASS21_XAI | TIMING | SHAPExplainer.explain_local | 0.0022 s
